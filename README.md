@@ -1,10 +1,19 @@
-<h1 align="center">Hi 👋, I'm Sumit Shingne</h1>
-<h3 align="center">📚 Electronics & Telecommunication Engineering Student | Passionate about: Machine Learning | Data Analytics | Software Developer | </h3>
+<div align="center">
 
+# 🟠 जय भवानी, जय शिवाजी! 🟠
+
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+Devanagari&weight=700&size=28&pause=1100&color=FF9933&center=true&vCenter=true&width=760&lines=Chhatrapati+Shivaji+Maharaj;छत्रपती+शिवाजी+महाराज;जय+भवानी%2C+जय+शिवाजी!" alt="Animated tribute to Chhatrapati Shivaji Maharaj" />
+
+### 🏰 Swarajya • Courage • Leadership 🗡️
+
+</div>
+
+<h1 align="center">Hi 👋, I'm Sumit Shingne</h1>
+<h3 align="center">📚 Electronics & Telecommunication Engineering Student | Passionate about: Machine Learning | Data Analytics | Software Developer</h3>
 
 - 🌱 I’m currently learning **Software engineering**
 
-- 📝 I regularly write articles on [https://medium.com/@shinganesumit80](https://medium.com/@shinganesumit80)
+- 📝 I regularly write articles on [Medium](https://medium.com/@shinganesumit80)
 
 - 📫 How to reach me **shinganesumit80@gmail.com**
 
